@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--boomcloud-yi5p512l.com/sitemap.xml
